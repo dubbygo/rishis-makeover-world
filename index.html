@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rishis Makeover World — Lakme Certified Makeup Artist | Kerala &amp; Bangalore</title>
+<meta name="description" content="Rishis Makeover World — Lakme Certified Professional Makeup Artist in Kerala and Bangalore. Bridal, Groom, Reception, Bharathanatyam, Mohiniyattam makeup, hair styling and saree draping. Appointment only. Book on Instagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;0,900;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--gold:#d4af37;--gold2:#f0d47a;--maroon:#7a1f2b;--wine:#4a0f18;--blush:#f6d7de;--ink:#0d0a10;--ink2:#171019;--ivory:#f7f0e6;--mut:#c9b8a8}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;background:var(--ink);color:var(--ivory);overflow-x:hidden}
+h1,h2,h3,.serif{font-family:'Playfair Display',serif}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+/* ---------- 3D stage helpers ---------- */
+.stage{perspective:1400px;perspective-origin:50% 40%}
+.tilt{transform-style:preserve-3d;will-change:transform}
+.reveal{opacity:0;transform:translateY(70px) rotateX(16deg);transform-origin:50% 100%;transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:translateY(0) rotateX(0)}
+.reveal-l{opacity:0;transform:translateX(-70px) rotateY(-16deg);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal-l.in{opacity:1;transform:translateX(0) rotateY(0)}
+.reveal-r{opacity:0;transform:translateX(70px) rotateY(16deg);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal-r.in{opacity:1;transform:translateX(0) rotateY(0)}
+.zoom{opacity:0;transform:scale(.82) translateZ(-120px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.zoom.in{opacity:1;transform:scale(1) translateZ(0)}
+/* ---------- nav ---------- */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(13,10,16,.82);backdrop-filter:blur(12px);border-bottom:1px solid rgba(212,175,55,.28)}
+.nav-in{max-width:1180px;margin:0 auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .rm{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f5dd8e,#d4af37 55%,#8a6d1f);color:#2a0a10;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:900;font-size:24px;box-shadow:0 0 0 2px rgba(212,175,55,.5),0 8px 22px rgba(0,0,0,.5);transform:rotateY(0deg);transition:transform .6s}
+.logo:hover .rm{transform:rotateY(360deg)}
+.logo b{font-family:'Playfair Display',serif;font-size:19px;letter-spacing:.5px}
+.logo small{display:block;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:3px;color:var(--gold);text-transform:uppercase}
+.nav-links{display:flex;gap:22px;font-size:14px;letter-spacing:1px;text-transform:uppercase}
+.nav-links a{opacity:.85}.nav-links a:hover{color:var(--gold2);opacity:1}
+.btn{display:inline-block;background:linear-gradient(135deg,#f0d47a,#d4af37 55%,#a8842a);color:#2a0a10;font-weight:600;padding:13px 28px;border-radius:40px;letter-spacing:1px;box-shadow:0 10px 26px rgba(212,175,55,.35);transition:transform .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 16px 34px rgba(212,175,55,.5)}
+.btn.ghost{background:transparent;color:var(--gold2);border:1.5px solid var(--gold);box-shadow:none}
+.btn.ig{background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af);color:#fff;box-shadow:0 10px 26px rgba(221,42,123,.4)}
+@media(max-width:760px){.nav-links{display:none}}
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100vh;padding:150px 0 90px;overflow:hidden;background:radial-gradient(900px 500px at 85% -10%,rgba(122,31,43,.65),transparent 60%),radial-gradient(700px 500px at 0% 110%,rgba(212,175,55,.22),transparent 60%),linear-gradient(180deg,#171019,#0d0a10)}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;pointer-events:none}
+.orb.o1{width:420px;height:420px;background:#7a1f2b;top:-120px;right:-80px}
+.orb.o2{width:300px;height:300px;background:#d4af37;bottom:10%;left:-120px;opacity:.28}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;color:var(--gold2);font-size:13px;font-weight:500}
+.hero h1{font-size:clamp(44px,7vw,84px);line-height:1.02;font-weight:900;margin:16px 0 6px;background:linear-gradient(120deg,#fff6da 10%,#f0d47a 40%,#d4af37 60%,#f6d7de 95%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 30px 60px rgba(0,0,0,.4)}
+.hero h1 em{display:block;font-style:italic;font-weight:600;font-size:.62em;letter-spacing:2px;color:var(--blush);-webkit-text-fill-color:var(--blush)}
+.hero p.lede{font-size:19px;line-height:1.65;color:var(--mut);max-width:520px;margin:18px 0 8px}
+.hero p.lede b{color:var(--ivory)}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 28px}
+.badge{border:1px solid rgba(212,175,55,.5);background:rgba(212,175,55,.08);color:var(--gold2);padding:8px 16px;border-radius:30px;font-size:13px;letter-spacing:1px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero-3d{position:relative;height:560px;transform-style:preserve-3d}
+@media(max-width:860px){.hero-3d{height:460px}}
+.hero-3d .card3d{position:absolute;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.6);border:1px solid rgba(212,175,55,.35)}
+.hero-3d .card3d img{width:100%;height:100%;object-fit:cover}
+.hero-3d .c1{width:62%;height:74%;top:0;right:6%;transform:translateZ(60px) rotateY(-8deg)}
+.hero-3d .c2{width:46%;height:52%;bottom:0;left:0;transform:translateZ(140px) rotateY(10deg)}
+.hero-3d .c3{width:34%;height:32%;top:6%;left:2%;transform:translateZ(220px) rotateY(14deg)}
+.hero-3d .tag{position:absolute;z-index:5;background:rgba(13,10,16,.9);border:1px solid var(--gold);border-radius:14px;padding:12px 18px;box-shadow:0 18px 40px rgba(0,0,0,.55);transform:translateZ(260px)}
+.hero-3d .tag.t1{bottom:16%;right:0}
+.hero-3d .tag.t2{top:44%;right:2%}
+.tag b{display:block;font-family:'Playfair Display',serif;font-size:19px;color:var(--gold2)}
+.tag span{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mut)}
+.scroll-hint{text-align:center;margin-top:56px;color:var(--mut);letter-spacing:4px;font-size:12px;text-transform:uppercase;animation:bob 2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+/* ---------- marquee ---------- */
+.marquee{background:linear-gradient(90deg,#7a1f2b,#a8842a,#7a1f2b);overflow:hidden;padding:14px 0;border-top:1px solid rgba(212,175,55,.5);border-bottom:1px solid rgba(212,175,55,.5)}
+.marquee-track{display:flex;gap:0;width:max-content;animation:slide 26s linear infinite;white-space:nowrap}
+.marquee-track span{font-family:'Playfair Display',serif;font-size:21px;font-style:italic;padding:0 26px;color:#fff6da}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* ---------- sections ---------- */
+section{padding:96px 0;position:relative}
+.sec-head{text-align:center;max-width:760px;margin:0 auto 56px}
+.sec-head .kick{letter-spacing:4px;text-transform:uppercase;color:var(--gold2);font-size:13px}
+.sec-head h2{font-size:clamp(34px,5vw,54px);margin:12px 0 14px;line-height:1.1}
+.sec-head h2 em{color:var(--gold2);font-style:italic}
+.sec-head p{color:var(--mut);font-size:17px;line-height:1.6}
+/* offers */
+.offers{background:linear-gradient(180deg,#0d0a10,#1a0e16 50%,#0d0a10)}
+.offer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+@media(max-width:860px){.offer-grid{grid-template-columns:1fr}}
+.offer{position:relative;background:linear-gradient(160deg,#221423,#120a12);border:1px solid rgba(212,175,55,.4);border-radius:24px;padding:30px 26px 34px;transform-style:preserve-3d;transition:transform .5s ease,box-shadow .5s;overflow:hidden}
+.offer::before{content:"";position:absolute;inset:0;background:radial-gradient(400px 200px at 50% -10%,rgba(212,175,55,.22),transparent 70%);pointer-events:none}
+.offer:hover{transform:translateY(-12px) rotateX(4deg) rotateY(-4deg);box-shadow:0 34px 60px rgba(0,0,0,.6),0 0 0 1px rgba(212,175,55,.5)}
+.offer.hot{border-color:var(--gold);background:linear-gradient(160deg,#3a1520,#1c0a12)}
+.save{position:absolute;top:14px;right:14px;z-index:3;background:linear-gradient(135deg,#f0d47a,#d4af37);color:#2a0a10;font-weight:600;font-size:13px;letter-spacing:1px;padding:7px 14px;border-radius:20px;box-shadow:0 6px 16px rgba(0,0,0,.45)}
+.offer .oimg{height:190px;border-radius:16px;overflow:hidden;margin-bottom:20px;transform:translateZ(30px)}
+.offer .oimg img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.offer:hover .oimg img{transform:scale(1.1)}
+.offer h3{font-size:25px;line-height:1.2;margin-bottom:6px;transform:translateZ(40px)}
+.offer p{color:var(--mut);font-size:15px;line-height:1.55;margin-bottom:18px;transform:translateZ(30px)}
+.price-row{display:flex;align-items:baseline;gap:12px;transform:translateZ(40px)}
+.price-now{font-family:'Playfair Display',serif;font-size:38px;font-weight:800;color:var(--gold2)}
+.price-was{font-size:19px;color:#9a8a7c;text-decoration:line-through}
+.offer .btn{width:100%;text-align:center;margin-top:20px;transform:translateZ(30px)}
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:860px){.svc-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.svc-grid{grid-template-columns:1fr}}
+.svc{background:rgba(255,255,255,.03);border:1px solid rgba(212,175,55,.28);border-radius:20px;padding:28px 24px;transform-style:preserve-3d;transition:transform .45s ease,border-color .45s;position:relative;overflow:hidden}
+.svc:hover{transform:translateY(-8px) rotateX(6deg);border-color:var(--gold)}
+.svc .ic{width:58px;height:58px;border-radius:16px;background:linear-gradient(135deg,#7a1f2b,#4a0f18);border:1px solid rgba(212,175,55,.5);display:flex;align-items:center;justify-content:center;margin-bottom:16px;transform:translateZ(30px)}
+.svc .ic svg{width:30px;height:30px;stroke:var(--gold2);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:22px;margin-bottom:8px;transform:translateZ(24px)}
+.svc p{color:var(--mut);font-size:15px;line-height:1.55;transform:translateZ(18px)}
+.svc .pr{margin-top:14px;font-family:'Playfair Display',serif;font-size:20px;color:var(--gold2);transform:translateZ(24px)}
+.svc .pr small{font-family:'Jost',sans-serif;font-size:13px;color:var(--mut);letter-spacing:1px}
+/* why */
+.why{background:linear-gradient(180deg,#0d0a10,#200f18 50%,#0d0a10)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+@media(max-width:860px){.why-grid{grid-template-columns:1fr 1fr}}
+.why-card{text-align:center;padding:34px 18px;border-radius:20px;background:rgba(212,175,55,.06);border:1px solid rgba(212,175,55,.3);transform-style:preserve-3d;transition:transform .5s}
+.why-card:hover{transform:translateY(-8px) rotateY(8deg)}
+.why-card .big{font-family:'Playfair Display',serif;font-size:44px;font-weight:900;color:var(--gold2);transform:translateZ(30px)}
+.why-card h3{font-size:19px;margin:10px 0 6px}
+.why-card p{color:var(--mut);font-size:14.5px;line-height:1.55}
+/* gallery — 3D coverflow */
+.gallery-wrap{perspective:1600px;overflow:hidden;padding:20px 0 40px}
+.gflow{display:flex;gap:22px;justify-content:center;transform-style:preserve-3d;transition:transform .2s linear;will-change:transform}
+.gcard{flex:0 0 270px;height:360px;border-radius:20px;overflow:hidden;position:relative;border:1px solid rgba(212,175,55,.4);box-shadow:0 24px 50px rgba(0,0,0,.55);transform-style:preserve-3d}
+.gcard img{width:100%;height:100%;object-fit:cover}
+.gcard figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px;background:linear-gradient(0deg,rgba(10,6,10,.92),transparent);font-family:'Playfair Display',serif;font-size:19px;transform:translateZ(30px)}
+.gcard figcaption small{display:block;font-family:'Jost',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold2)}
+/* booking */
+.book{background:radial-gradient(700px 400px at 50% 0%,rgba(122,31,43,.55),transparent 70%),linear-gradient(180deg,#0d0a10,#1a0e16)}
+.book-card{max-width:860px;margin:0 auto;text-align:center;background:linear-gradient(160deg,#241324,#120a12);border:1px solid rgba(212,175,55,.5);border-radius:30px;padding:56px 30px;box-shadow:0 40px 80px rgba(0,0,0,.6);transform-style:preserve-3d}
+.book-card h2{font-size:clamp(32px,5vw,48px);margin-bottom:12px}
+.book-card h2 em{color:var(--gold2)}
+.book-card p{color:var(--mut);font-size:17px;line-height:1.65;max-width:600px;margin:0 auto 26px}
+.book-steps{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:30px}
+.step{flex:1;min-width:170px;background:rgba(255,255,255,.04);border:1px solid rgba(212,175,55,.3);border-radius:16px;padding:18px 14px}
+.step b{display:block;font-family:'Playfair Display',serif;font-size:30px;color:var(--gold2)}
+.step span{font-size:14px;color:var(--mut)}
+/* faq */
+.faq-list{max-width:820px;margin:0 auto}
+.faq{background:rgba(255,255,255,.03);border:1px solid rgba(212,175,55,.28);border-radius:16px;margin-bottom:14px;overflow:hidden}
+.faq summary{cursor:pointer;padding:20px 24px;font-family:'Playfair Display',serif;font-size:20px;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:28px;color:var(--gold2);flex:0 0 auto}
+.faq[open ] summary::after{content:"–"}
+.faq p{padding:0 24px 22px;color:var(--mut);line-height:1.65;font-size:16px}
+/* footer */
+footer{background:#08060a;border-top:1px solid rgba(212,175,55,.35);padding:70px 0 34px;text-align:center}
+footer .fname{font-family:'Playfair Display',serif;font-size:clamp(38px,7vw,72px);font-weight:900;line-height:1;background:linear-gradient(120deg,#fff6da,#f0d47a 45%,#d4af37 65%,#f6d7de);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:10px}
+footer p{color:var(--mut);font-size:15px;line-height:1.7}
+footer .flinks{margin:22px 0;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+footer .fine{font-size:13px;color:#8a7a6c;margin-top:26px}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-in">
+    <a class="logo" href="#top"><span class="rm">R</span><span><b>Rishis Makeover World</b><small>Kerala &bull; Bangalore</small></span></a>
+    <div class="nav-links"><a href="#offers">Offers</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#faq">FAQ</a></div>
+    <a class="btn" href="https://instagram.com/rishis_makeover_world" target="_blank" rel="noopener">Book on Instagram</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero stage" id="top">
+  <div class="orb o1" data-speed="0.25"></div>
+  <div class="orb o2" data-speed="-0.18"></div>
+  <div class="wrap hero-grid">
+    <div class="tilt">
+      <span class="eyebrow reveal in">Lakme Certified &bull; Professional Makeup Artist</span>
+      <h1 class="reveal in">RISHIS<br>MAKEOVER<em>World</em></h1>
+      <p class="lede reveal in">I am a <b>Lakme Certified Professional Makeup Artist</b> with 2 years of experience in Bridal, Groom, Reception, Bharathanatyam and Mohiniyattam makeup, hair styling and saree draping — in <b>Kerala and Bangalore</b>.</p>
+      <div class="badges reveal in">
+        <span class="badge">Lakme Certified</span><span class="badge">2 Years Experience</span><span class="badge">Appointment Only</span><span class="badge">Kerala &amp; Bangalore</span>
+      </div>
+      <div class="hero-cta reveal in">
+        <a class="btn ig" href="https://instagram.com/rishis_makeover_world" target="_blank" rel="noopener">Book on Instagram &#8599;</a>
+        <a class="btn ghost" href="#offers">See Offers &#8595;</a>
+      </div>
+    </div>
+    <div class="hero-3d tilt" id="hero3d">
+      <div class="card3d c1" data-depth="0.10"><img src="images/makeup-hero.jpg" alt="Professional makeup artistry"></div>
+      <div class="card3d c2" data-depth="0.22"><img src="images/bridal.jpg" alt="Bridal look"></div>
+      <div class="card3d c3" data-depth="0.32"><img src="images/products.jpg" alt="Makeup products"></div>
+      <div class="tag t1"><b>2 Years</b><span>Experience</span></div>
+      <div class="tag t2"><b>Lakme</b><span>Certified Artist</span></div>
+    </div>
+  </div>
+  <div class="scroll-hint">Scroll for the 3D experience &#8595;</div>
+</header>
+
+<!-- MARQUEE -->
+<div class="marquee"><div class="marquee-track" id="marqueeTrack">
+  <span>Bridal Makeup</span><span>&#10022;</span><span>Groom Makeup</span><span>&#10022;</span><span>Reception Look</span><span>&#10022;</span><span>Bharathanatyam</span><span>&#10022;</span><span>Mohiniyattam</span><span>&#10022;</span><span>Hair Styling</span><span>&#10022;</span><span>Saree Draping</span><span>&#10022;</span>
+</div></div>
+
+<!-- OFFERS -->
+<section class="offers stage" id="offers">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kick">Special Offers</div>
+      <h2>Looks You Will <em>Love</em></h2>
+      <p>Real offers from the Rishis Makeover World catalog — limited-time prices with the old price struck through. Book on Instagram to confirm your slot.</p>
+    </div>
+    <div class="offer-grid">
+      <article class="offer hot tilt reveal">
+        <span class="save">SAVE &#8377;500</span>
+        <div class="oimg"><img src="images/dance.jpg" alt="Bharathanatyam signature makeup"></div>
+        <h3>Bharathanatyam Signature</h3>
+        <p>Premium Signature package — the complete classical dance look: bold eyes, traditional finish and stage-ready glow.</p>
+        <div class="price-row"><span class="price-now">&#8377;2,500</span><span class="price-was">&#8377;3,000</span></div>
+        <a class="btn ig" href="https://instagram.com/rishis_makeover_world" target="_blank" rel="noopener">Book This Look &#8599;</a>
+      </article>
+      <article class="offer tilt reveal">
+        <span class="save">SAVE &#8377;1,000</span>
+        <div class="oimg"><img src="images/reception.jpg" alt="Reception party look"></div>
+        <h3>Reception Look</h3>
+        <p>Reception Party Look — glamorous evening makeup that photographs beautifully and lasts the whole celebration.</p>
+        <div class="price-row"><span class="price-now">&#8377;5,000</span><span class="price-was">&#8377;6,000</span></div>
+        <a class="btn ig" href="https://instagram.com/rishis_makeover_world" target="_blank" rel="noopener">Book This Look &#8599;</a>
+      </article>
+      <article class="offer tilt reveal">
+        <span class="save">SAVE &#8377;300</span>
+        <div class="oimg"><img src="images/stage.jpg" alt="Bharathanatyam stage look"></div>
+        <h3>Bharathanatyam Stage</h3>
+        <p>Navaratri special offer — the classic stage look for dance performances and festive occasions.</p>
+        <div class="price-row"><span class="price-now">&#8377;700</span><span class="price-was">&#8377;1,000</span></div>
+        <a class="btn ig" href="https://instagram.com/rishis_makeover_world" target="_blank" rel="noopener">Book This Look &#8599;</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="stage" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kick">What I Do</div>
+      <h2>Every Look, <em>Done Right</em></h2>
+      <p>From bridal mornings to classical dance stages — every service is done by a Lakme Certified professional. Message on Instagram for prices and availability.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc tilt reveal-l">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9C.9 8.9 2.6 5.5 5.7 5c1.9-.3 3.7.7 4.6 2.2h3.4c.9-1.5 2.7-2.5 4.6-2.2 3.1.5 4.8 3.9 3.2 7-2.5 4.5-9.5 9-9.5 9z"/><path d="M12 7v14"/></svg></div>
+        <h3>Bridal Makeup</h3>
+        <p>The complete bridal look — flawless base, statement eyes and a finish that stays perfect from ceremony to photographs.</p>
+        <div class="pr">DM for Price <small>&bull; Instagram</small></div>
+      </article>
+      <article class="svc tilt reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6.5 8-6.5s8 2.5 8 6.5"/></svg></div>
+        <h3>Groom Makeup</h3>
+        <p>Natural, camera-ready grooming for the groom — clean skin, even tone and a confident finish for the big day.</p>
+        <div class="pr">DM for Price <small>&bull; Instagram</small></div>
+      </article>
+      <article class="svc tilt reveal-r">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.2 5.6L20 10l-5.8 1.4L12 17l-2.2-5.6L4 10l5.8-1.4z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></div>
+        <h3>Reception Look</h3>
+        <p>Reception Party Look — glamorous evening makeup built to shine under lights and in every photo.</p>
+        <div class="pr">&#8377;5,000 <small><s>&#8377;6,000</s> &bull; Offer</small></div>
+      </article>
+      <article class="svc tilt reveal-l">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3c2 3 5 4.5 5 8a5 5 0 0 1-10 0c0-3.5 3-5 5-8z"/><path d="M9 21h6"/></svg></div>
+        <h3>Bharathanatyam Makeup</h3>
+        <p>Classical dance makeup — bold eyes, traditional colours and a stage-ready look. Signature and stage packages available.</p>
+        <div class="pr">From &#8377;700 <small>&bull; Signature &#8377;2,500</small></div>
+      </article>
+      <article class="svc tilt reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 18c4-1 5-6 8-6s4 5 8 6"/><path d="M12 12V6"/><circle cx="12" cy="4" r="1.6"/></svg></div>
+        <h3>Mohiniyattam Makeup</h3>
+        <p>The graceful Mohiniyattam look — soft, elegant and true to the tradition of Kerala's classical dance.</p>
+        <div class="pr">DM for Price <small>&bull; Instagram</small></div>
+      </article>
+      <article class="svc tilt reveal-r">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M6 21v-4a6 6 0 1 1 12 0v4"/><path d="M6 17h12"/><path d="M10 7h4"/></svg></div>
+        <h3>Hair Styling</h3>
+        <p>Bridal buns, braids, curls and classic updos — styled to match your look and stay in place all day.</p>
+        <div class="pr">DM for Price <small>&bull; Instagram</small></div>
+      </article>
+      <article class="svc tilt reveal-l">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 4v10l-7 4-7-4V7z"/><path d="M12 3v18M5 7l14 10M19 7L5 17"/></svg></div>
+        <h3>Saree Draping</h3>
+        <p>Perfect pleats and neat draping for bridal and traditional occasions — elegant, comfortable and photo-ready.</p>
+        <div class="pr">DM for Price <small>&bull; Instagram</small></div>
+      </article>
+      <article class="svc tilt reveal" style="background:linear-gradient(135deg,#7a1f2b,#3a1520);border-color:var(--gold)">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></div>
+        <h3>Appointment Only</h3>
+        <p>Every booking is by appointment — your slot, your artist, your time. Message on Instagram to reserve your date.</p>
+        <div class="pr">Kerala &amp; Bangalore</div>
+      </article>
+      <article class="svc tilt reveal-r">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></div>
+        <h3>See My Work</h3>
+        <p>Follow @rishis_makeover_world on Instagram for real looks, reels and the latest offers.</p>
+        <div class="pr">@rishis_makeover_world</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why stage">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kick">Why Rishis</div>
+      <h2>Certified. Experienced. <em>Trusted.</em></h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card tilt zoom"><div class="big">Lakme</div><h3>Certified Artist</h3><p>Lakme Certified Professional Makeup Artist — trained, certified and professional.</p></div>
+      <div class="why-card tilt zoom"><div class="big">2 Years</div><h3>Experience</h3><p>2 years of hands-on experience in bridal, reception and classical dance makeup.</p></div>
+      <div class="why-card tilt zoom"><div class="big">2 Cities</div><h3>Kerala &amp; Bangalore</h3><p>Serving clients in Kerala and Bangalore — book your city slot on Instagram.</p></div>
+      <div class="why-card tilt zoom"><div class="big">100%</div><h3>Appointment Only</h3><p>Every client gets a dedicated appointment — no rush, full attention to your look.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY — 3D coverflow -->
+<section class="stage" id="gallery" style="padding-bottom:40px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kick">Gallery</div>
+      <h2>Scroll Through <em>The Looks</em></h2>
+      <p>Keep scrolling — the gallery turns in 3D as you move. Bridal, reception, classical dance and styling inspiration.</p>
+    </div>
+  </div>
+  <div class="gallery-wrap">
+    <div class="gflow" id="gflow">
+      <figure class="gcard"><img src="images/makeup-hero.jpg" alt="Makeup artistry"><figcaption>Bridal Artistry<small>Makeup</small></figcaption></figure>
+      <figure class="gcard"><img src="images/bridal.jpg" alt="Wedding look"><figcaption>Wedding Day<small>Bridal</small></figcaption></figure>
+      <figure class="gcard"><img src="images/reception.jpg" alt="Reception glamour"><figcaption>Reception Glamour<small>Party Look</small></figcaption></figure>
+      <figure class="gcard"><img src="images/dance.jpg" alt="Dance look"><figcaption>Classical Dance<small>Bharathanatyam</small></figcaption></figure>
+      <figure class="gcard"><img src="images/hair.jpg" alt="Hair styling"><figcaption>Hair Styling<small>Styling</small></figcaption></figure>
+      <figure class="gcard"><img src="images/tools.jpg" alt="Hair wash and care"><figcaption>Hair Ritual<small>Salon Care</small></figcaption></figure>
+      <figure class="gcard"><img src="images/hair-finish.jpg" alt="Hair finish"><figcaption>Finishing Touch<small>Hair</small></figcaption></figure>
+      <figure class="gcard"><img src="images/portrait.jpg" alt="Portrait look"><figcaption>Portrait Glow<small>Makeup</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="book stage" id="book">
+  <div class="wrap">
+    <div class="book-card tilt reveal">
+      <div class="kick" style="letter-spacing:4px;text-transform:uppercase;color:var(--gold2);font-size:13px">Book Your Slot</div>
+      <h2>Your Look Is One <em>Message Away</em></h2>
+      <p>Appointments are limited and by booking only. Send a message on Instagram with your date, city (Kerala or Bangalore) and the look you want — and your slot is reserved.</p>
+      <div class="book-steps">
+        <div class="step"><b>1</b><span>Message on Instagram</span></div>
+        <div class="step"><b>2</b><span>Pick your look &amp; date</span></div>
+        <div class="step"><b>3</b><span>Appointment confirmed</span></div>
+      </div>
+      <a class="btn ig" href="https://instagram.com/rishis_makeover_world" target="_blank" rel="noopener" style="font-size:17px;padding:16px 36px">Message on Instagram &#8599;</a>
+      <p style="margin:22px 0 0;font-size:14px">@rishis_makeover_world &nbsp;&bull;&nbsp; Kerala and Bangalore &nbsp;&bull;&nbsp; Appointment only</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="stage" id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kick">Good To Know</div>
+      <h2>Questions, <em>Answered</em></h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq reveal"><summary>How do I book an appointment?</summary><p>Message @rishis_makeover_world on Instagram with your date, city and the look you want. Your appointment is confirmed on Instagram — bookings are appointment only.</p></details>
+      <details class="faq reveal"><summary>Where are you located?</summary><p>Rishis Makeover World serves clients in Kerala and Bangalore. Mention your city when you message, so your slot is planned for the right place.</p></details>
+      <details class="faq reveal"><summary>What services do you offer?</summary><p>Bridal makeup, groom makeup, reception looks, Bharathanatyam and Mohiniyattam makeup, hair styling and saree draping — all by a Lakme Certified professional.</p></details>
+      <details class="faq reveal"><summary>What are your prices?</summary><p>Current offers: Bharathanatyam Signature &#8377;2,500 (was &#8377;3,000), Reception Look &#8377;5,000 (was &#8377;6,000), and Bharathanatyam Stage Navaratri special &#8377;700 (was &#8377;1,000). For other services, message on Instagram for the price.</p></details>
+      <details class="faq reveal"><summary>Do I need an appointment?</summary><p>Yes — Rishis Makeover World works by appointment only, so every client gets full attention. Book early, especially for wedding season and Navaratri.</p></details>
+      <details class="faq reveal"><summary>Can I see your work first?</summary><p>Yes — follow @rishis_makeover_world on Instagram and Rishis Makeover World on Facebook to see real looks and the latest offers.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fname reveal">RISHIS MAKEOVER WORLD</div>
+    <p>Lakme Certified Professional Makeup Artist &bull; 2 Years Experience<br>Bridal &bull; Groom &bull; Reception &bull; Bharathanatyam &bull; Mohiniyattam &bull; Hair Styling &bull; Saree Draping<br>Kerala and Bangalore &bull; Appointment Only</p>
+    <div class="flinks">
+      <a class="btn ig" href="https://instagram.com/rishis_makeover_world" target="_blank" rel="noopener">Instagram &#8599;</a>
+      <a class="btn ghost" href="https://www.facebook.com/search/top?q=Rishis%20Makeover%20World" target="_blank" rel="noopener">Facebook &#8599;</a>
+    </div>
+    <p class="fine">Rishis Makeover World &bull; Demo concept website — prices as listed in the official catalog.</p>
+  </div>
+</footer>
+
+<script>
+// ---------- reveal on scroll ----------
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .12});
+document.querySelectorAll('.reveal,.reveal-l,.reveal-r,.zoom').forEach(el => io.observe(el));
+
+// ---------- parallax orbs + hero depth ----------
+const orbs = document.querySelectorAll('[data-speed]');
+const heroCards = document.querySelectorAll('#hero3d [data-depth]');
+const marquee = document.getElementById('marqueeTrack');
+marquee.innerHTML += marquee.innerHTML; // seamless loop
+let ticking = false;
+function onScroll(){
+  if (ticking) return; ticking = true;
+  requestAnimationFrame(() => {
+    const y = window.scrollY;
+    orbs.forEach(o => { o.style.transform = 'translateY(' + (y * parseFloat(o.dataset.speed)) + 'px)'; });
+    heroCards.forEach(c => {
+      const d = parseFloat(c.dataset.depth);
+      c.style.marginTop = (y * d * -0.35) + 'px';
+    });
+    // 3D coverflow: rotate the gallery by scroll progress through its section
+    const gf = document.getElementById('gflow');
+    const r = gf.getBoundingClientRect();
+    const vh = window.innerHeight;
+    if (r.top < vh && r.bottom > 0) {
+      const p = Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
+      const rot = (p - .5) * 28; // -14deg .. +14deg
+      gf.style.transform = 'rotateY(' + rot + 'deg) translateZ(0)';
+      gf.querySelectorAll('.gcard').forEach((card, i) => {
+        const off = (i - 3.5) / 3.5;
+        card.style.transform = 'rotateY(' + (off * -14 + rot * .4) + 'deg) translateZ(' + (Math.abs(off) * -60) + 'px)';
+      });
+    }
+    ticking = false;
+  });
+}
+window.addEventListener('scroll', onScroll, {passive: true});
+onScroll();
+
+// ---------- mouse tilt on 3D cards ----------
+document.querySelectorAll('.tilt').forEach(card => {
+  card.addEventListener('mousemove', e => {
+    const r = card.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - .5;
+    const y = (e.clientY - r.top) / r.height - .5;
+    card.style.transform = 'perspective(900px) rotateY(' + (x * 8) + 'deg) rotateX(' + (y * -8) + 'deg)';
+  });
+  card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+});
+
+// ---------- hero 3D float ----------
+const hero3d = document.getElementById('hero3d');
+hero3d.addEventListener('mousemove', e => {
+  const r = hero3d.getBoundingClientRect();
+  const x = (e.clientX - r.left) / r.width - .5;
+  const y = (e.clientY - r.top) / r.height - .5;
+  hero3d.style.transform = 'rotateY(' + (x * 6) + 'deg) rotateX(' + (y * -6) + 'deg)';
+});
+hero3d.addEventListener('mouseleave', () => { hero3d.style.transform = ''; });
+</script>
+</body>
+</html>
